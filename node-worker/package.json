@@ -9,6 +9,6 @@
     "send": "node --env-file=.env send-entries.mjs users.json"
   },
   "dependencies": {
-    "prizerail": "^0.5.0"
+    "prizerail": "1.9.0"
   }
 }
